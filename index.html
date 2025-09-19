@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1 class="main-title">Weather Dashboard</h1>
+            <div class="search-box">
+                <input type="text" id="city-input" placeholder="Enter a city name">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+                <button id="location-btn"><i class="fas fa-location-crosshairs"></i></button>
+            </div>
+            <div class="button-group">
+                <a href="route.html" class="action-btn">Plan Routes <i class="fas fa-arrow-right"></i></a>
+                <button id="download-report-btn" class="action-btn">Download Report <i class="fas fa-download"></i></button>
+            </div>
+        </header>
+
+        <main>
+            <div class="weather-card current-weather">
+                <h2 class="city-name">Loading...</h2>
+                <div class="main-info">
+                    <p class="date"></p>
+                    <img id="weather-icon" src="https://tse2.mm.bing.net/th/id/OIP.S0UVTDlC2SKNjel2zYhaDgHaF7?pid=Api&P=0&h=180" alt="Weather Icon" class="animated-icon">
+                    <h3 class="temperature"></h3>
+                </div>
+                <div class="details">
+                    <p class="description"></p>
+                    <p class="feels-like"></p>
+                    <div class="extra-info">
+                        <div class="info-item">
+                            <i class="fas fa-water"></i>
+                            <p>Humidity: <span class="humidity"></span></p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-wind"></i>
+                            <p>Wind Speed: <span class="wind-speed"></span></p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-sun"></i>
+                            <p>UV Index: <span class="uv-index">N/A</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="forecast-container">
+                <h2>5-Day Forecast</h2>
+                <div class="forecast-cards">
+                    </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

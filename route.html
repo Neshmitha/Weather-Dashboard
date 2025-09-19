@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Route Planner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="route.js" defer></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1 class="main-title">Route Planner</h1>
+            <div class="route-input-group">
+                <input type="text" id="start-location-input" placeholder="Starting location">
+                <input type="text" id="end-location-input" placeholder="Ending location">
+                <button id="plan-route-btn"><i class="fas fa-route"></i> Plan Route</button>
+            </div>
+            <div class="button-group">
+                <a href="index.html" class="action-btn">Back to Weather <i class="fas fa-arrow-left"></i></a>
+                <button id="start-navigation-btn" class="action-btn" style="display: none;">Start Navigation <i class="fas fa-map-marked-alt"></i></button>
+            </div>
+        </header>
+
+        <main>
+            <div id="route-map"></div>
+            
+            <div class="location-weather-container">
+                <div id="start-weather-card" class="weather-card location-weather-card">
+                    <h3 class="location-name">Starting Location</h3>
+                    <div class="location-info">
+                        <img class="weather-icon-small" src="" alt="Weather Icon">
+                        <div class="weather-details-small">
+                            <p class="temp-small"></p>
+                            <p class="desc-small"></p>
+                        </div>
+                    </div>
+                </div>
+                <div id="end-weather-card" class="weather-card location-weather-card">
+                    <h3 class="location-name">Ending Location</h3>
+                    <div class="location-info">
+                        <img class="weather-icon-small" src="" alt="Weather Icon">
+                        <div class="weather-details-small">
+                            <p class="temp-small"></p>
+                            <p class="desc-small"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="route-details" class="weather-card">
+                <h3>Weather Along the Route</h3>
+                <div id="waypoint-weather-container">
+                    <p class="initial-message">Enter your start and end locations to see the weather along your route.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
